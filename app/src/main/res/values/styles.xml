@@ -1,7 +1,5 @@
 
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <style name="EditorButton">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">0dp</item>
@@ -11,5 +9,4 @@
         <item name="android:textSize">14sp</item>
         <item name="android:backgroundTint">#555555</item>
     </style>
-
 </resources>
